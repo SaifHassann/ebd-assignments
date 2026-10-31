@@ -1,0 +1,85 @@
+$ git --version
+git version 2.47.0
+
+Exit code: 0
+
+$ node -v
+v24.22.0
+
+Exit code: 0
+
+$ node init.js
+Environment check
+==================
+[OK]   Node.js is installed  (v24.22.0)
+[OK]   git is installed  (git version 2.47.0)
+[OK]   git config "user.name" is set  (Saifeldin Darwish)
+[OK]   git config "user.email" is set  (saifeldin.darwish@student.giu-berlin.de)
+[OK]   this folder has a git remote (you cloned it)  (https://github.com/SaifHassann/ebd-assignment-1.git)
+==================
+Everything looks good.
+
+Created step1/hi.js
+
+Next: run hi.js
+
+Exit code: 0
+
+$ node hi.js (expected failure from the project root)
+node:internal/modules/cjs/loader:1568
+  throw err;
+  ^
+
+Error: Cannot find module '/Users/saifhassan/Desktop/Semester Abroad/UNI/EBD/assignment 1/hi.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at Module._load (node:internal/modules/cjs/loader:1341:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.22.0
+
+Exit code: 1
+
+$ node step1/hi.js
+Hello! You made it to step1.
+Created step2/okay.js
+
+Next: go back to the project's root folder, then run okay.js.
+
+Exit code: 0
+
+$ node okay.js (from step2)
+okay.
+Created assignment/generate.js
+
+Next: go back to the project's root folder, then run generate.js.
+
+Exit code: 0
+
+$ node generate.js (from assignment)
+
+=========================================
+  A trial awaits. Answer the door below.
+=========================================
+
+Your name, adventurer? > Your student ID? > 
+Choose your class:
+  [1] Warrior   [2] Mage   [3] Rogue
+> 
+A wild Ash Phoenix blocks your path near Alexandria.
+Ash Phoenix HP: 779
+Your weapon hums with sealed power...
+
+question.md written.
+
+Next: write assignment/solution.js, then run:
+  node solution.js
+
+Exit code: 0
