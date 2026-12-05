@@ -1,11 +1,15 @@
 # Start here
 
+This course guide is for Assignment 2. In this combined repo, run its npm
+commands from the `Assignment 2` folder. Assignment 3 has its own package and
+lockfile in the sibling `Assignment 3` folder.
+
 The slides that walk through all of this: [instructions.pdf](instructions.pdf).
 
 1. Make sure you used **Use this template** on GitHub and cloned **your own**
    copy. Open the folder in VS Code.
 2. Open a terminal: **Terminal → New Terminal**.
-3. Run `npm install` — once, ever.
+3. Run `npm install` in this folder. Assignment 3 has a separate install.
 4. Submit your repo's link to the form, once, now: <https://forms.gle/xWbT6eoxfiFLC2eY9>
    You will need your name, your student ID, your tutorial number and your
    repo's URL.

@@ -9,7 +9,7 @@ the exact blow.
 
 ## Your trial
 
-Create `solution.js` in this same folder (`assignment/`). When run with
+Create `solution.js` in this same folder (`Assignment 1/`). When run with
 `node solution.js`, it must print exactly four lines, in this order:
 
 1. Your hero name

@@ -3,3 +3,14 @@ coverage/
 .DS_Store
 Thumbs.db
 npm-debug.log*
+
+# Local Assignment 1 setup artifacts; the submitted challenge is in Assignment 1/.
+/RESULTS.md
+/assignment-01.pdf
+/assignment/
+/evidence/
+/init.js
+/lib/
+/reference/
+/step1/
+/step2/

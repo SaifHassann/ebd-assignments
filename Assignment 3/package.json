@@ -1,8 +1,8 @@
 {
-  "name": "ebd-assignments",
+  "name": "ebd-assignment-3",
   "version": "1.0.0",
   "private": true,
-  "description": "EBD (BINF 503) Winter 2026 — JavaScript and web refresher workbook",
+  "description": "EBD (BINF 503) Winter 2026 — Assignment 3 web workbook",
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -11,15 +11,10 @@
     "test": "node scripts/test.js",
     "test:watch": "node scripts/test.js --watch",
     "modules": "node scripts/modules.js",
-    "open": "node scripts/open.js",
-    "example": "node 07-npm/example.js"
+    "open": "node scripts/open.js"
   },
   "devDependencies": {
     "jsdom": "^30.1.1",
     "vitest": "^3.2.4"
-  },
-  "dependencies": {
-    "dayjs": "^1.11.23",
-    "nanoid": "^6.0.2"
   }
 }
