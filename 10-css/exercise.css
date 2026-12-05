@@ -1,0 +1,59 @@
+/* 10-css — your work goes in this file.
+ *
+ * The lesson is example.css:      npm run open 10
+ * See your own page with:         npm run open 10 exercise
+ * Check your work with:           npm test 10
+ *
+ * exercise.html is written for you and must not be edited. Every class and
+ * element named below already exists in it.
+ *
+ * Write each rule where its TODO is, then delete the TODO comment. The exact
+ * colours, sizes and fonts are yours to choose unless a TODO says otherwise —
+ * make it look like something you would not be embarrassed by.
+ *
+ * Keep the page open in the browser and refresh after each change.
+ */
+
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  color: #19304b;
+  background-color: #f3f6fb;
+}
+
+.page {
+  max-width: 58rem;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: #075e46;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.card-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 12rem;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+}
+
+.price {
+  color: #075e46;
+  font-weight: 700;
+}

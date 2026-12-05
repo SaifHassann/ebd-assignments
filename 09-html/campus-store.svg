@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Notebook and pen on a desk</title>
+  <rect width="640" height="360" rx="24" fill="#dce8f4" />
+  <rect x="160" y="58" width="260" height="230" rx="14" fill="#fffdf5" stroke="#294563" stroke-width="8" />
+  <path d="M205 112h170M205 151h170M205 190h170M205 229h120" stroke="#88a2bc" stroke-width="8" stroke-linecap="round" />
+  <path d="m440 84 32-18 83 145-32 18z" fill="#e29b46" stroke="#294563" stroke-width="8" stroke-linejoin="round" />
+  <path d="m523 229 32-18 9 40-30 17z" fill="#294563" />
+</svg>

@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 2rem;
+  color: #19304b;
+  background-color: #f3f6fb;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.article-card {
+  margin-block: 0.5rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.5rem;
+  color: #19304b;
+  background-color: #ffffff;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.45rem;
+  color: #ffffff;
+  background-color: #075e46;
+  font: inherit;
+  cursor: pointer;
+}
